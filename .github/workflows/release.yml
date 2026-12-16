@@ -1,0 +1,27 @@
+name: Release Ludo Game APK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts and verify checksum
+        run: |
+          cat apk/part-* | base64 -d > Ludo-Game.apk
+          echo "b3503965e8ec73bd92c902e1ab5ba660d84b5c3aedc42f78aa38ef77e4daf559  Ludo-Game.apk" | sha256sum -c -
+          ls -la Ludo-Game.apk
+      - name: Create GitHub Release v1.1 with APK asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.1
+          name: Ludo Game v1.1
+          body: |
+            Ludo Game by Manik Hossain — free offline Android Ludo for 2–6 players.
+            Download Ludo-Game.apk below, install, and play fully offline (no internet needed).
+            Android 7.0+ · ~170 KB · Developed by Manik Hossain — https://www.manikhossain.in/
+          files: Ludo-Game.apk
