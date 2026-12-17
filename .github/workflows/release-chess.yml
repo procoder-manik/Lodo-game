@@ -1,0 +1,32 @@
+name: Release Chess APK
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apk-chess/**'
+      - '.github/workflows/release-chess.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts and verify checksum
+        run: |
+          cat apk-chess/part-* | base64 -d > Chess.apk
+          echo "06e9b8b9e7ccc7eb24038bdb5730990c715aae76fd44a961d037353d5934c9bb  Chess.apk" | sha256sum -c -
+          ls -la Chess.apk
+      - name: Create GitHub Release chess-v1.0 with APK asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: chess-v1.0
+          name: Chess v1.0
+          body: |
+            Chess (দাবা) by Manik Hossain — real chess vs smart bot, free and fully offline on Android.
+            Bot Easy to Master, 9 piece designs, Real Board 3D tilt, full rules and clocks. Bangla + English, glowing dark mode.
+            Download Chess.apk below, install, and play fully offline (no internet needed, no permissions).
+            Android 7.0+ · ~174 KB · Play online: https://www.manikhossain.in/play-chess
+            Developed by Manik Hossain — https://www.manikhossain.in/
+          files: Chess.apk
