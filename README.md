@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## দাবা — Chess
+
+Real **chess vs a smart bot** — **Easy / Normal / Hard / Master** alpha-beta engine, **9 piece designs** (3D Glossy, Crystal, Neon, Marble, Wood, Gold & Onyx, Emerald, Classic, Royal), Real Board 3D tilt, full rules (castling, en passant, promotion, draw rules), clocks, hint and eval bar. 2-player pass-and-play too.
+
+- ▶️ Play online: https://www.manikhossain.in/play-chess
+- ⬇️ Download APK: [Chess.apk](https://github.com/procoder-manik/Lodo-game/releases/download/chess-v1.0/Chess.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~174 KB · fully offline, no permissions
+
 ## ম্যাচ-৩ — Match-3
 
 Sweet candy **Match-3 puzzle** — **30 levels** with score/collect/jelly goals, special candies (striped, colour bomb, wrapped), cascade combos and stars. Progress saves on your phone.
