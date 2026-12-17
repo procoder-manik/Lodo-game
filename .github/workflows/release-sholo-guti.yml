@@ -1,0 +1,32 @@
+name: Release Sholo Guti APK
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apk-sholo-guti/**'
+      - '.github/workflows/release-sholo-guti.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts and verify checksum
+        run: |
+          cat apk-sholo-guti/part-* | base64 -d > Sholo-Guti.apk
+          echo "095acb923e16772b03f99db29d1bfd46d0ef3eb6a430f416873f219a8c74bc2d  Sholo-Guti.apk" | sha256sum -c -
+          ls -la Sholo-Guti.apk
+      - name: Create GitHub Release sholo-guti-v1.0 with APK asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: sholo-guti-v1.0
+          name: Sholo Guti v1.0
+          body: |
+            Sholo Guti (ষোল গুটি) by Manik Hossain — Bengal's traditional sixteen-soldiers board game, free and fully offline on Android.
+            Play against a smart bot (Easy / Normal / Hard / Master) or with 2 players on one phone. 37-point board, chain captures, 3 piece designs, Bangla + English, dark/light.
+            Download Sholo-Guti.apk below, install, and play fully offline (no internet needed, no permissions).
+            Android 7.0+ · ~98 KB · Play online: https://www.manikhossain.in/play-sholo-guti
+            Developed by Manik Hossain — https://www.manikhossain.in/
+          files: Sholo-Guti.apk
