@@ -1,0 +1,32 @@
+name: Release Snake & Ladder APK
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apk-snake-ladder/**'
+      - '.github/workflows/release-snake-ladder.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts and verify checksum
+        run: |
+          cat apk-snake-ladder/part-* | base64 -d > Snake-Ladder.apk
+          echo "337c843d3d209b34a8b5f600f2cdc2e0d700467e16903fb76522944eff477b10  Snake-Ladder.apk" | sha256sum -c -
+          ls -la Snake-Ladder.apk
+      - name: Create GitHub Release snake-ladder-v1.0 with APK asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: snake-ladder-v1.0
+          name: Snake & Ladder v1.0
+          body: |
+            Snake & Ladder (সাপ-লুডু) by Manik Hossain — the classic family race to 100, free and fully offline on Android.
+            2-6 players, humans and bots on one phone. Soft pastel board, extra turn on a six, bounce-back past 100, optional capture rule, Bangla + English, glowing dark mode.
+            Download Snake-Ladder.apk below, install, and play fully offline (no internet needed, no permissions).
+            Android 7.0+ · ~290 KB · Play online: https://www.manikhossain.in/play-snake-ladder
+            Developed by Manik Hossain — https://www.manikhossain.in/
+          files: Snake-Ladder.apk
