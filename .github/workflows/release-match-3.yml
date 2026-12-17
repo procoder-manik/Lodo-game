@@ -1,0 +1,32 @@
+name: Release Match-3 APK
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apk-match-3/**'
+      - '.github/workflows/release-match-3.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts and verify checksum
+        run: |
+          cat apk-match-3/part-* | base64 -d > Match-3.apk
+          echo "759e99dbef4eee5925bbb3bcdf3f52483e878f7c8cdc7602ed30e197c454dcfd  Match-3.apk" | sha256sum -c -
+          ls -la Match-3.apk
+      - name: Create GitHub Release match-3-v1.0 with APK asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: match-3-v1.0
+          name: Match-3 v1.0
+          body: |
+            Match-3 (ম্যাচ-৩) by Manik Hossain — sweet candy puzzle, free and fully offline on Android.
+            30 levels, special candies, cascade combos and stars. Bangla + English, glowing dark mode.
+            Download Match-3.apk below, install, and play fully offline (no internet needed, no permissions).
+            Android 7.0+ · ~234 KB · Play online: https://www.manikhossain.in/play-match-3
+            Developed by Manik Hossain — https://www.manikhossain.in/
+          files: Match-3.apk
