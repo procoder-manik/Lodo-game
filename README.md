@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android board games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## হাউসি বিঙ্গো — Housie Bingo
+
+Classic **Housie/Tambola** for **2–6 players** — voice number caller 1–90, authentic 3×9 ticket, 6 prizes from Early Five to Full House, bots on one phone. Auto-mark or tap to cut numbers yourself.
+
+- ▶️ Play online: https://www.manikhossain.in/play-housie-bingo
+- ⬇️ Download APK: [Housie-Bingo.apk](https://github.com/procoder-manik/Lodo-game/releases/download/housie-bingo-v1.0/Housie-Bingo.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~270 KB · fully offline, no permissions
+
 ## সাপ-লুডু — Snake & Ladder
 
 The classic family **race to 100** for **2–6 players** — soft pastel board, gentle snakes and ladders, humans and bots mixed on one phone. Extra turn on a six, bounce-back past 100, optional capture rule.
