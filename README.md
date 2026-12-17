@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android board games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## সাপ-লুডু — Snake & Ladder
+
+The classic family **race to 100** for **2–6 players** — soft pastel board, gentle snakes and ladders, humans and bots mixed on one phone. Extra turn on a six, bounce-back past 100, optional capture rule.
+
+- ▶️ Play online: https://www.manikhossain.in/play-snake-ladder
+- ⬇️ Download APK: [Snake-Ladder.apk](https://github.com/procoder-manik/Lodo-game/releases/download/snake-ladder-v1.0/Snake-Ladder.apk) (one-click download)
+- 🎨 Pixel soft-pastel board, glowing dark mode, 3 pawn designs, Bangla + English
+- 📱 Android 7.0+ · only ~290 KB · fully offline, no permissions
+
 ## ষোল গুটি — Sholo Guti
 
 Bengal's traditional **sixteen-soldiers** board game: authentic 37-point board, **16 vs 16** pieces, jump captures and chain captures. Play against a smart bot (Easy / Normal / Hard / Master) or with **2 players** on one phone.
