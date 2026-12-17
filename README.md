@@ -1,6 +1,15 @@
 # Games by Manik Hossain 🎲
 
-Free, premium, fully offline Android board games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
+Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
+
+## ম্যাচ-৩ — Match-3
+
+Sweet candy **Match-3 puzzle** — **30 levels** with score/collect/jelly goals, special candies (striped, colour bomb, wrapped), cascade combos and stars. Progress saves on your phone.
+
+- ▶️ Play online: https://www.manikhossain.in/play-match-3
+- ⬇️ Download APK: [Match-3.apk](https://github.com/procoder-manik/Lodo-game/releases/download/match-3-v1.0/Match-3.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~234 KB · fully offline, no permissions
 
 ## হাউসি বিঙ্গো — Housie Bingo
 
