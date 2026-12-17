@@ -1,0 +1,32 @@
+name: Release Housie Bingo APK
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apk-housie-bingo/**'
+      - '.github/workflows/release-housie-bingo.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts and verify checksum
+        run: |
+          cat apk-housie-bingo/part-* | base64 -d > Housie-Bingo.apk
+          echo "cd2dfc7e8c490323f8e6d80508e65146d679a23d08cebfa7190fe470b41e098d  Housie-Bingo.apk" | sha256sum -c -
+          ls -la Housie-Bingo.apk
+      - name: Create GitHub Release housie-bingo-v1.0 with APK asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: housie-bingo-v1.0
+          name: Housie Bingo v1.0
+          body: |
+            Housie Bingo (হাউসি বিঙ্গো) by Manik Hossain — classic Tambola, free and fully offline on Android.
+            2-6 players with bots on one phone. Voice number caller 1-90, authentic ticket, 6 prizes from Early Five to Full House, Bangla + English, glowing dark mode.
+            Download Housie-Bingo.apk below, install, and play fully offline (no internet needed, no permissions).
+            Android 7.0+ · ~270 KB · Play online: https://www.manikhossain.in/play-housie-bingo
+            Developed by Manik Hossain — https://www.manikhossain.in/
+          files: Housie-Bingo.apk
