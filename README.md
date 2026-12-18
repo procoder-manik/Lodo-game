@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## রং কার্ড — Rang Card
+
+Classic **Rang / Court Piece** partnership card game — **you + partner bot vs 2 opponents**, trump (রং) called from the first 5 cards, 13 cards each, Court/Kot scoring, smart partner-aware bots (Easy / Normal / Hard), **5 card designs** and a full **A-to-Z rules guide**.
+
+- ▶️ Play online: https://www.manikhossain.in/play-rang-card
+- ⬇️ Download APK: [Rang-Card.apk](https://github.com/procoder-manik/Lodo-game/releases/download/rang-card-v1.0/Rang-Card.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~1.1 MB · fully offline, no permissions
+
 ## দাবা — Chess
 
 Real **chess vs a smart bot** — **Easy / Normal / Hard / Master** alpha-beta engine, **9 piece designs** (3D Glossy, Crystal, Neon, Marble, Wood, Gold & Onyx, Emerald, Classic, Royal), Real Board 3D tilt, full rules (castling, en passant, promotion, draw rules), clocks, hint and eval bar. 2-player pass-and-play too.
