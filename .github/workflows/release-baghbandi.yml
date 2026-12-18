@@ -1,0 +1,26 @@
+name: Release Baghbandi APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/release-baghbandi.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts
+        run: |
+          cat apk-baghbandi/part-aa apk-baghbandi/part-ab | base64 -d > Baghbandi.apk
+          echo "c50009b9fbad74f9a9256e49890bcd9da637bce434ae6afb2abe23dac9bd7fcb  Baghbandi.apk" | sha256sum -c -
+          ls -la Baghbandi.apk
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create baghbandi-v1.0 Baghbandi.apk \
+            --title "Baghbandi v1.0" \
+            --notes "Baghbandi (বাঘবন্দি / Bagh Chal) v1.0 — offline Android APK, no permissions. Play online: https://www.manikhossain.in/play-baghbandi" \
+            || gh release upload baghbandi-v1.0 Baghbandi.apk --clobber
