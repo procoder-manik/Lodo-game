@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## কেরাম — Carrom
+
+Real-physics **Carrom** — drag the striker, pull back, aim and pocket. **Queen cover (+3)**, striker foul, smart **Easy / Normal / Hard** bots, **2 players** or **4-player 2v2** partnership, **8 premium board designs**, **unlockable strikers** (Power / Control / Royal Gold / Diamond) and a full **A-to-Z rules guide**.
+
+- ▶️ Play online: https://www.manikhossain.in/play-carrom
+- ⬇️ Download APK: [Carrom.apk](https://github.com/procoder-manik/Lodo-game/releases/download/carrom-v1.0/Carrom.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~238 KB · fully offline, no permissions
+
 ## বাঘবন্দি — Baghbandi
 
 Traditional **Baghbandi / Bagh Chal** hunt game — **4 tigers vs 20 goats**. Play as the tigers, defend as the goats, or 2-player on one phone, with smart **Easy / Normal / Hard** bots, **4 piece designs** with realistic tiger/goat art and a full **A-to-Z rules guide**.
