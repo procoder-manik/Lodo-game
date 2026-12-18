@@ -1,0 +1,26 @@
+name: Release Sudoku APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/release-sudoku.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts
+        run: |
+          cat apk-sudoku/part-aa apk-sudoku/part-ab | base64 -d > Sudoku.apk
+          echo "59ea581b47ed09cfb2ca8658c3965af1cfb0df1fe9c4ab2c64f2c8c45e10cb7e  Sudoku.apk" | sha256sum -c -
+          ls -la Sudoku.apk
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create sudoku-v1.0 Sudoku.apk \
+            --title "Sudoku v1.0" \
+            --notes "Sudoku (সুডোকু) v1.0 — offline Android APK, no permissions. Play online: https://www.manikhossain.in/play-sudoku" \
+            || gh release upload sudoku-v1.0 Sudoku.apk --clobber
