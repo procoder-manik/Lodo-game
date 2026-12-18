@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## বাঘবন্দি — Baghbandi
+
+Traditional **Baghbandi / Bagh Chal** hunt game — **4 tigers vs 20 goats**. Play as the tigers, defend as the goats, or 2-player on one phone, with smart **Easy / Normal / Hard** bots, **4 piece designs** with realistic tiger/goat art and a full **A-to-Z rules guide**.
+
+- ▶️ Play online: https://www.manikhossain.in/play-baghbandi
+- ⬇️ Download APK: [Baghbandi.apk](https://github.com/procoder-manik/Lodo-game/releases/download/baghbandi-v1.0/Baghbandi.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~178 KB · fully offline, no permissions
+
 ## রং কার্ড — Rang Card
 
 Classic **Rang / Court Piece** partnership card game — **you + partner bot vs 2 opponents**, trump (রং) called from the first 5 cards, 13 cards each, Court/Kot scoring, smart partner-aware bots (Easy / Normal / Hard), **5 card designs** and a full **A-to-Z rules guide**.
