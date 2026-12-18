@@ -1,0 +1,26 @@
+name: Release Rang Card APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/release-rang-card.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts
+        run: |
+          cat apk-rang-card/part-aa apk-rang-card/part-ab | base64 -d > Rang-Card.apk
+          echo "e87521ef1b6b42fe632b7bb352bac8a8c5b8bdd3a0144564848213106112ed91  Rang-Card.apk" | sha256sum -c -
+          ls -la Rang-Card.apk
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create rang-card-v1.0 Rang-Card.apk \
+            --title "Rang Card v1.0" \
+            --notes "Rang Card (রং কার্ড / Court Piece) v1.0 — offline Android APK, no permissions. Play online: https://www.manikhossain.in/play-rang-card" \
+            || gh release upload rang-card-v1.0 Rang-Card.apk --clobber
