@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## সুডোকু — Sudoku
+
+**Sudoku** with a **Daily Challenge + streak**, **Easy / Medium / Hard / Expert** puzzles with a guaranteed unique solution, **notes, hints, undo, stats and resume**, **4 board designs** and a full **A-to-Z beginner guide** with visual examples.
+
+- ▶️ Play online: https://www.manikhossain.in/play-sudoku
+- ⬇️ Download APK: [Sudoku.apk](https://github.com/procoder-manik/Lodo-game/releases/download/sudoku-v1.0/Sudoku.apk) (one-click download)
+- 🎨 Pixel soft-pastel design, glowing dark mode, Bangla + English
+- 📱 Android 7.0+ · only ~214 KB · fully offline, no permissions
+
 ## কেরাম — Carrom
 
 Real-physics **Carrom** — drag the striker, pull back, aim and pocket. **Queen cover (+3)**, striker foul, smart **Easy / Normal / Hard** bots, **2 players** or **4-player 2v2** partnership, **8 premium board designs**, **unlockable strikers** (Power / Control / Royal Gold / Diamond) and a full **A-to-Z rules guide**.
