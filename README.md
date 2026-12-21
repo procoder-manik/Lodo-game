@@ -2,6 +2,15 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## ঢাকা অটো পাগলা — Dhaka Auto Pagla
+
+Open-city 3D **Dhaka Auto Pagla** — drive your battery auto through Dhaka: **passenger fares**, **charging & fuel**, **police chase & bribe**, **auto mode**, **on-foot** talk menu (extort / threaten / beat / snatch), **races**, **mini-games** and a full earn-and-spend economy.
+
+- ▶️ Play online: https://www.manikhossain.in/play-dhaka-auto-pagla
+- ⬇️ Download APK: [Dhaka-Auto-Pagla.apk](https://github.com/procoder-manik/Lodo-game/releases/download/dhaka-auto-pagla-v1.0/Dhaka-Auto-Pagla.apk) (one-click download)
+- 🎨 Stylized 3D Dhaka, day/sunset/night, Bangla + English, portrait + landscape
+- 📱 Android 7.0+ · only ~794 KB · fully offline, no permissions
+
 ## সুডোকু — Sudoku
 
 **Sudoku** with a **Daily Challenge + streak**, **Easy / Medium / Hard / Expert** puzzles with a guaranteed unique solution, **notes, hints, undo, stats and resume**, **4 board designs** and a full **A-to-Z beginner guide** with visual examples.
