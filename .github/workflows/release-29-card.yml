@@ -1,0 +1,23 @@
+name: Release 29 Card Game APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/release-29-card.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts
+        run: |
+          cat apk-29-card/part-aa apk-29-card/part-ab | base64 -d > 29-Card-Game.apk
+          echo "9cacd0eb562859df4516439488591dc38e139f250aa5282b89ed6e2312af1fe6  29-Card-Game.apk" | sha256sum -c -
+          ls -la 29-Card-Game.apk
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create 29-card-v1.0 29-Card-Game.apk --title "29 Card Game v1.0" --notes "29 Card Game v1.0 — offline Android APK, no permissions. Play online: https://www.manikhossain.in/play-29-card" || gh release upload 29-card-v1.0 29-Card-Game.apk --clobber
