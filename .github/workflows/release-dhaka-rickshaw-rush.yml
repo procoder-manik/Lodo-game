@@ -1,0 +1,23 @@
+name: Release Dhaka Rickshaw Rush APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/release-dhaka-rickshaw-rush.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK from base64 parts
+        run: |
+          cat apk-dhaka-rickshaw-rush/part-aa apk-dhaka-rickshaw-rush/part-ab | base64 -d > Dhaka-Rickshaw-Rush.apk
+          echo "5e751dcba47573aa8a26480ebb0562d94e75a122edb542fe1c739e05f14afbb0  Dhaka-Rickshaw-Rush.apk" | sha256sum -c -
+          ls -la Dhaka-Rickshaw-Rush.apk
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create dhaka-rickshaw-rush-v1.0 Dhaka-Rickshaw-Rush.apk --title "Dhaka Rickshaw Rush v1.0" --notes "Dhaka Rickshaw Rush v1.0 — offline Android APK, no permissions. Play online: https://www.manikhossain.in/play-dhaka-rickshaw-rush" || gh release upload dhaka-rickshaw-rush-v1.0 Dhaka-Rickshaw-Rush.apk --clobber
