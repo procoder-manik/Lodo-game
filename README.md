@@ -2,6 +2,24 @@
 
 Free, premium, fully offline Android games — no internet permission, works in airplane mode. Play online in the browser or download the tiny APK.
 
+## ঢাকা রিকশা রাশ — Dhaka Rickshaw Rush
+
+Endless **Dhaka Rickshaw Rush** racer — swipe/drag lanes, hold **boost**, ring the **bell** to move traffic, dodge **CNG / car / bus / truck / potholes**, collect **coins**, pick up **passengers** for fares, grab the **fuchka shield**, chain **near-miss combos**, level up every 500m, day/sunset/night themes, coin **upgrades** and 3 missions.
+
+- ▶️ Play online: https://www.manikhossain.in/play-dhaka-rickshaw-rush
+- ⬇️ Download APK: [Dhaka-Rickshaw-Rush.apk](https://github.com/procoder-manik/Lodo-game/releases/download/dhaka-rickshaw-rush-v1.0/Dhaka-Rickshaw-Rush.apk) (one-click download)
+- 🎨 Premium Dhaka art, Bangla + English, portrait
+- 📱 Android 7.0+ · only ~298 KB · fully offline, no permissions
+
+## ২৯ কার্ড — 29 Card Game
+
+Partnership **29 Card Game** — you + partner bot vs 2 opponent bots. **Bid from 16** on your first 4 cards, keep your **secret trump (রং)** hidden until you must reveal it, and win **29 points** (J=3, 9=2, A=1, 10=1). Designed **A/K/Q/J** card art, **4 designs**, smart bots (Easy / Normal / Hard) and an **11-step beginner rules guide**.
+
+- ▶️ Play online: https://www.manikhossain.in/play-29-card
+- ⬇️ Download APK: [29-Card-Game.apk](https://github.com/procoder-manik/Lodo-game/releases/download/29-card-v1.0/29-Card-Game.apk) (one-click download)
+- 🎨 Designed face cards, glowing dark table, Bangla + English
+- 📱 Android 7.0+ · only ~1.3 MB · fully offline, no permissions
+
 ## ঢাকা অটো পাগলা — Dhaka Auto Pagla
 
 Open-city 3D **Dhaka Auto Pagla** — drive your battery auto through Dhaka: **passenger fares**, **charging & fuel**, **police chase & bribe**, **auto mode**, **on-foot** talk menu (extort / threaten / beat / snatch), **races**, **mini-games** and a full earn-and-spend economy.
